@@ -1,0 +1,86 @@
+{
+  "folders": [
+    {
+      "path": "C:\\DevTools\\#REPOS\\LT-MISSION-CONTROL",
+      "name": "🏭 LT Mission Control"
+    },
+    {
+      "path": "C:\\DevTools\\#REPOS\\antigravity-ide",
+      "name": "🧠 Antigravity IDE (Skills Source)"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    },
+    "search.exclude": {
+      "**/node_modules": true
+    },
+    "workbench.colorCustomizations": {
+      "activityBar.background": "#0d1117",
+      "statusBar.background": "#1a1f2e",
+      "titleBar.activeBackground": "#0d1117",
+      "titleBar.activeForeground": "#00ffee"
+    },
+    "workbench.editor.tabSizing": "shrink",
+    "roo-cline.defaultMode": "lumesia-orchestrator",
+    "kilo-code.defaultMode": "lumesia-orchestrator"
+  },
+  "extensions": {
+    "recommendations": [
+      "rooveterinaryinc.roo-cline",
+      "saoudrizwan.claude-dev",
+      "kilocode.kilo-code",
+      "github.vscode-pull-request-github",
+      "ms-python.python",
+      "esbenp.prettier-vscode"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": []
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "🚀 Antigravity: Activate Mission Control",
+        "type": "shell",
+        "command": "echo Mission Control Active -- 573 Skills Loaded -- Mode: ULTRA/CREATIVE",
+        "type": "shell",
+        "presentation": {
+          "reveal": "always",
+          "panel": "shared"
+        },
+        "runOptions": {
+          "runOn": "folderOpen"
+        }
+      },
+      {
+        "label": "🔍 Antigravity: Run Security Check",
+        "type": "shell",
+        "command": "python .agent/scripts/checklist.py .",
+        "options": {
+          "cwd": "${workspaceFolder}"
+        }
+      },
+      {
+        "label": "✅ Antigravity: Full Verification",
+        "type": "shell",
+        "command": "python .agent/scripts/verify_all.py .",
+        "options": {
+          "cwd": "${workspaceFolder}"
+        }
+      },
+      {
+        "label": "🔄 Antigravity: Sync ULTRA Skills",
+        "type": "shell",
+        "command": "node C:\\DevTools\\#REPOS\\antigravity-ide\\sync-ultra.js",
+        "presentation": {
+          "reveal": "always"
+        }
+      }
+    ]
+  }
+}
